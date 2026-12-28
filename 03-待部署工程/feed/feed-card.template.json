@@ -1,0 +1,26 @@
+{
+  "__comment": "这是设计定稿模板，不是可直接 push 的配置。部署时请编辑 pull 下来的 feed/feed-card.json（保留真实 AppID/CardAppID），把下面字段与取值填进去；令牌值来自：__APP_ID__/__OPEN_CARD_ID__ ← 沙箱环境变量 printf '%s' \"$APP_ID\" / \"$OPEN_CARD_ID\"；__CARD_BACKGROUND_URL__/__PRIMARY_COLOR__/__BG_MUSIC_URL__ ← 合并 reply 返回 JSON 的 background.url / background.baseColor / bgm.url；__PAGE_URL__ ← 平台「获取小程序分享链接工具」按 PageIndex 生成的 UgUrl。",
+  "AppID": "__APP_ID__",
+  "CardAppID": "__OPEN_CARD_ID__",
+  "PlanName": "情绪汽水铺 - 情绪解压互动投放计划",
+  "TemplateType": 5,
+  "TemplateStyleType": 6,
+  "DataFetchMode": "dynamic",
+  "CardBackgroundUrl": "__CARD_BACKGROUND_URL__",
+  "PrimaryColor": "__PRIMARY_COLOR__",
+  "BgMusicUrl": "__BG_MUSIC_URL__",
+  "BgmConfig": {
+    "auto_play": true,
+    "landing_behavior": "pause",
+    "bgm_ducking_volume": 0.2
+  },
+  "Button": "进店开酿",
+  "RecommendReasonPrefix": "把心情",
+  "RecommendReasonSuffix": "酿成汽水",
+  "ContentInfoList": [
+    {
+      "PageIndex": "pages/index/index",
+      "PageURL": "__PAGE_URL__"
+    }
+  ]
+}

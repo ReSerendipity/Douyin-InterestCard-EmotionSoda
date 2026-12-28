@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>情绪汽水铺 · 本地交互原型 V3</title>
+<link rel="stylesheet" href="prototype.css" />
+</head>
+<body>
+  <header class="page-head">
+    <div class="page-head-inner">
+      <div class="brand">
+        <span class="brand-mark"></span>
+        <div class="brand-text">
+          <strong>情绪汽水铺</strong>
+          <span>兴趣卡 · 本地交互原型 V3（卡面 + 落地页 + 冬日限定图鉴 / 海报 / 汽水墙）</span>
+        </div>
+      </div>
+      <div class="page-actions">
+        <span class="size-label">卡面档位</span>
+        <div class="seg" id="sizeSeg">
+          <button data-size="s" type="button">小档 343×300</button>
+          <button data-size="m" type="button" class="is-active">中档 370×442</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="stage-wrap">
+    <section class="stage-col">
+      <div class="col-caption">
+        <span class="col-no">01</span>
+        <div>
+          <div class="col-title">兴趣卡卡面</div>
+          <div class="col-desc">Feed 宿主内的 Widget：选心情 → 汽水瓶变色 → 点「进店开酿」</div>
+        </div>
+      </div>
+
+      <div class="feed-phone">
+        <div class="feed-top">
+          <div class="feed-avatar"></div>
+          <div class="feed-user">
+            <div class="feed-name">深夜汽水铺</div>
+            <div class="feed-time">刚刚 · 今日营业</div>
+          </div>
+          <span class="feed-more">···</span>
+        </div>
+        <div class="feed-title">把心情酿成汽水</div>
+        <div class="widget-slot" id="widgetSlot">
+          <div class="widget size-m" id="widget">
+            <div class="w-body">
+              <div class="w-top">
+                <div class="w-kicker"><span class="w-kicker-dot"></span>今日特调 · 点心情换一杯</div>
+                <div class="w-question">此刻，你是什么味道？</div>
+              </div>
+              <div class="w-stage">
+                <div class="w-bottle-wrap">
+                  <div class="w-halo" id="wHalo"></div>
+                  <img id="wBottle" class="w-bottle" src="assets/bottle-sun.png" alt="晴 · 橘子汽水" draggable="false" />
+                </div>
+                <div class="w-info">
+                  <div class="w-special" id="wSpecial">今日特调 · 橘子日落</div>
+                  <div class="w-mood-title" id="wTitle">晴 · 橘子汽水</div>
+                  <div class="w-mood-line" id="wLine">把开心装进气泡里</div>
+                  <div class="w-pills" id="wPills"></div>
+                </div>
+              </div>
+            </div>
+            <div class="w-footer">
+              <button class="w-cta" id="wCta" type="button">
+                <span>进店开酿</span><span class="w-cta-arrow">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="feed-foot">
+          <span>不感兴趣</span>
+          <span class="feed-foot-mid">兴趣卡由创作者制作</span>
+          <span>查看详情</span>
+        </div>
+      </div>
+      <div class="col-tip">提示：点击卡面的四枚风味胶囊，再点「进店开酿」把当前心情带进右侧落地页。</div>
+    </section>
+
+    <section class="stage-col">
+      <div class="col-caption">
+        <span class="col-no">02</span>
+        <div>
+          <div class="col-title">兴趣卡落地页</div>
+          <div class="col-desc">选心情 → 添配料 → 摇一摇 → 票根海报 / 图鉴 / 今日汽水墙</div>
+        </div>
+      </div>
+
+      <div class="landing-phone" id="landingPhone">
+        <div class="landing-scroll" id="landingScroll">
+          <div class="l-bg"></div>
+          <div class="l-nav">
+            <span class="l-nav-time">21:30</span>
+            <span class="l-nav-pill">···</span>
+          </div>
+          <div class="l-wrap">
+            <div class="l-intro">
+              <div class="l-sign"><span class="l-sign-dot"></span>今夜营业中 · 情绪汽水铺</div>
+              <h1 class="l-h1">把心情，<br />酿成一瓶汽水</h1>
+              <p class="l-sub">4 种心情 × 12 种配料，共 1144 种特调，还有冬日限定彩蛋。选一种此刻的心情，添两三种喜欢的配料，轻轻摇一摇——今晚的特调只为你的心情营业。</p>
+            </div>
+
+            <div class="l-stats" aria-live="polite">
+              <div class="l-stat"><span class="l-stat-label">已酿</span><strong id="lBrewCount">0</strong><span class="l-stat-unit">瓶</span></div>
+              <span class="l-stat-sep"></span>
+              <div class="l-stat"><span class="l-stat-label">今日</span><strong id="lTodayCount">0</strong><span class="l-stat-unit">瓶</span></div>
+              <span class="l-stat-sep"></span>
+              <div class="l-stat"><span class="l-stat-label">图鉴</span><strong id="lAtlasCount">0</strong><span class="l-stat-unit">/ 8</span></div>
+            </div>
+
+            <div class="l-form" id="lForm">
+              <section class="l-step">
+                <div class="l-step-head">
+                  <span class="l-step-no">01</span>
+                  <span class="l-step-title">选一种心情</span>
+                </div>
+                <div class="l-moods" id="lMoods"></div>
+              </section>
+
+              <section class="l-step">
+                <div class="l-step-head">
+                  <span class="l-step-no">02</span>
+                  <span class="l-step-title">添两三种配料</span>
+                  <span class="l-count" id="lCount">已选 0 / 3</span>
+                </div>
+                <div class="l-ings" id="lIngs"></div>
+                <div class="l-winter-hint">冬日彩蛋：同时加入 3 种带「冬日」标记的配料，点亮限定款图鉴。</div>
+              </section>
+
+              <section class="l-step l-brew">
+                <div class="l-step-head">
+                  <span class="l-step-no">03</span>
+                  <span class="l-step-title">摇一摇，开酿</span>
+                </div>
+                <div class="l-bottle-stage">
+                  <div class="l-bubbles" id="lBubbles"></div>
+                  <div class="l-halo" id="lHalo"></div>
+                  <img id="lBottle" class="l-bottle" src="assets/bottle-sun.png" alt="情绪汽水瓶" draggable="false" />
+                  <div class="l-tag" id="lTag">晴 · 橘子汽水</div>
+                </div>
+                <button class="l-shake" id="lShake" type="button">摇一摇开酿</button>
+                <div class="l-hint" id="lHint">再选 1 种配料就能开酿啦</div>
+              </section>
+            </div>
+
+            <section class="l-result" id="lResult" hidden>
+              <div class="l-result-kicker">你的情绪汽水</div>
+              <div class="l-result-edition" id="rEdition" hidden>冬日限定 · 隐藏配方达成</div>
+              <h2 class="l-result-name" id="rName">晚风与月光的<br />橘子日落</h2>
+              <div class="l-result-stage">
+                <div class="l-result-halo" id="rHalo"></div>
+                <img class="l-result-bottle" id="rBottle" src="assets/bottle-sun.png" alt="你的情绪汽水" draggable="false" />
+                <div class="l-result-stamp" id="rStamp">NO.20261219-328<br /><span>今日限定</span></div>
+              </div>
+              <div class="l-result-sub" id="rSub">晴 · 橘子汽水</div>
+              <div class="l-recipe" id="rRecipe"></div>
+              <div class="l-metrics">
+                <div class="l-metric">
+                  <div class="l-metric-row"><span>回甘指数</span><strong id="rSweetVal">87</strong></div>
+                  <div class="l-bar"><i id="rSweetBar"></i></div>
+                </div>
+                <div class="l-metric">
+                  <div class="l-metric-row"><span>气泡浓度</span><strong id="rFizzVal">76%</strong></div>
+                  <div class="l-bar l-bar-cool"><i id="rFizzBar"></i></div>
+                </div>
+              </div>
+              <p class="l-tasting" id="rTasting"></p>
+              <blockquote class="l-q" id="rQuote"></blockquote>
+              <div class="l-when" id="rWhen"></div>
+              <div class="l-actions">
+                <button class="l-primary" id="lPosterBtn" type="button">做成海报</button>
+                <button class="l-ghost" id="lCopyBtn" type="button">复制分享文案</button>
+              </div>
+              <div class="l-again-row">
+                <button class="l-mini is-strong" id="lRandomBtn" type="button">再摇一瓶</button>
+                <button class="l-mini" id="lAgain" type="button">自己再调一瓶</button>
+              </div>
+              <div class="l-footnote">情绪也有保质期，建议今天喝完。</div>
+            </section>
+
+            <section class="l-atlas" id="lAtlas">
+              <div class="l-sec-head">
+                <div>
+                  <h3 class="l-sec-title">汽水图鉴</h3>
+                  <p class="l-sec-sub">每酿一种心情点亮普通瓶；集齐 3 种冬日配料，点亮限定瓶</p>
+                </div>
+                <span class="l-sec-meta" id="lAtlasMeta">0 / 8</span>
+              </div>
+              <div class="l-atlas-grid" id="lAtlasGrid"></div>
+            </section>
+
+            <section class="l-wall" id="lWall">
+              <div class="l-sec-head">
+                <div>
+                  <h3 class="l-sec-title">今日汽水墙</h3>
+                  <p class="l-sec-sub">看看今天大家酿了什么，点一下照这瓶调</p>
+                </div>
+                <span class="l-sec-meta" id="lWallMeta">8 瓶</span>
+              </div>
+              <div class="l-wall-filters" id="lWallFilters" role="group" aria-label="汽水墙筛选">
+                <button type="button" data-wall-filter="all" class="is-active" aria-pressed="true">全部</button>
+                <button type="button" data-wall-filter="mine" aria-pressed="false">我的新作</button>
+                <button type="button" data-wall-filter="winter" aria-pressed="false">冬日限定</button>
+              </div>
+              <div class="l-wall-list" id="lWallList"></div>
+            </section>
+
+            <div class="l-compliance">仅供娱乐 · 本页汽水是情绪主题的创意互动，不添加真实配料，也不构成饮食、健康或医疗建议。</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-tip">提示：至少选择 2 种配料；选满 3 种后其余配料会被锁定。海报为本地 Canvas 生成，下载 PNG 不需要联网。</div>
+    </section>
+  </main>
+
+  <footer class="page-foot">
+    <span>本地原型 V3 · 无任何外链资源</span>
+    <span>正式部署时由「抖音兴趣卡 CLI」生成工程并通过 TRAE 上传校验</span>
+  </footer>
+
+  <div class="poster-modal" id="posterModal" hidden>
+    <div class="poster-dialog" role="dialog" aria-modal="true" aria-label="情绪汽水票根海报">
+      <div class="poster-head">
+        <span id="posterTitle">今日特调 · 票根海报</span>
+        <button class="poster-x" id="posterClose" type="button">关闭</button>
+      </div>
+      <img class="poster-img" id="posterImg" alt="情绪汽水票根海报" />
+      <div class="poster-actions">
+        <a class="l-primary" id="posterDownload" href="#" download="emotion-soda-poster.png">保存海报 PNG</a>
+        <button class="l-ghost" id="posterCopy" type="button">复制分享文案</button>
+      </div>
+      <p class="poster-tip">本地原型会直接下载 PNG；正式上线后改为写入系统相册。</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <script src="prototype.js"></script>
+</body>
+</html>
