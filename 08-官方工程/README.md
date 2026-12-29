@@ -1,13 +1,6 @@
-> **状态：暂时归档（Temporary Archive）｜2026-12-29**
->
-> 本仓库处于 GitHub 只读归档状态。这是**暂时归档**，不是永久归档，也不代表项目终止。
-> 归档期间，代码、提交历史以及已有的 Release / Pages 保持可访问；公开仓可克隆、Star、Fork，私有仓仅限现有协作者。不能提交代码、发起 Issue / PR、评论或发布新版本。
-> 恢复开发时，由仓库所有者解除归档（unarchive），更新本声明，并同步修改治理台账中的 `lifecycle`。
-> 治理口径见 [ReSerendipity/.github 治理规范 §15.7](https://github.com/ReSerendipity/.github/blob/main/governance/REPOSITORY_GUIDELINES.md)。
+# 情绪汽水铺 · 官方兴趣卡工程工作区
 
-# soda-shop — 情绪汽水铺 · 官方兴趣卡工程工作区
-
-《把心情酿成汽水》抖音兴趣卡的官方 CLI 工程目录（Taro + React 18 + TypeScript + pnpm 10.4.1），与交付包 `../Douyin-InterestCard-EmotionSoda` 配套。
+《把心情酿成汽水》抖音兴趣卡的官方 CLI 工程目录（Taro + React 18 + TypeScript + pnpm 10.4.1），现作为 `Douyin-InterestCard-EmotionSoda` 仓库的 `08-官方工程/` 子目录维护；原独立仓库 `soda-shop` 已并入本仓并保留提交历史。
 
 - 项目 ID：`card_7720960024587078435_ext`
 - 代码版本：V16（commitId `fd88b4b210691a925cc11a037efb40f3a802bb68`）
@@ -47,11 +40,13 @@ pnpm build:tt       # 抖音小程序端构建
 
 ## 与交付包 / 实测记录的关系
 
-- `../Douyin-InterestCard-EmotionSoda`：《情绪汽水铺》项目总文件夹——策划方案、离线原型、`03-待部署工程/`（与 V16 对齐的源码与配置快照）、发布物料、执行报告与 V2/V3 优化说明。
-- `../emotionSpecialBenchmark`：2026-12-19 对竞品《今日情绪特调》的逐帧实测记录（V2 优化的依据）。
+- `../`：同一仓库的交付包部分——《情绪汽水铺》策划方案、离线原型、`03-待部署工程/`（与 V16 对齐的源码与配置快照）、发布物料、执行报告与 V2/V3 优化说明。
+- 竞品《今日情绪特调》2026-12-19 的逐帧实测记录已独立归档在 `ReSerendipity/Emotion-Special-Benchmark`（V2 优化依据）。
 - 说明：`project.config.json` / `package.json` 中的 `microapp`、`兴趣卡落地页空项目` 属官方脚手架默认值，不代表作品名。
 
 ## 本地工具目录（不入库）
+
+> 以下路径相对于 `08-官方工程/`，在工程目录内运行 CLI 时生成，不入库。
 
 - `.agents/`：兴趣卡 CLI / Agent 技能缓存（约 11.7 MB，可重新安装）
 - `.dycard/`：兴趣卡 CLI 运行产物（浏览器截图、调用记录、预览二维码；自带 `.gitignore` 全忽略）
