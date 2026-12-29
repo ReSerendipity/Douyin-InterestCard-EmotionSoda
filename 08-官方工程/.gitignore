@@ -1,0 +1,32 @@
+.env.dev
+.env*
+!.env.example
+.tmp/
+dist/
+dist-web/
+dist-tt/
+deploy_versions/
+.temp/
+.rn_temp/
+node_modules/
+.DS_Store
+Thumbs.db
+.swc
+!.vscode
+.home
+.turbo/
+.pnpm-store/
+.vibecoding/
+opencard/.cache-inputs/
+!icons/dist/
+
+# 本地工具生成目录（兴趣卡 CLI / Agent 技能缓存，不入库）
+.agents/
+.dycard/
+.trae/
+.cursor/
+.workbuddy/
+
+# 临时与日志
+*.log
+*.tmp

@@ -1,0 +1,25 @@
+{
+  "AppID": "tt31a3471eafd4922601",
+  "CardAppID": "tt11ad67108fdab22e22",
+  "PlanName": "情绪汽水铺 - 情绪解压互动投放计划",
+  "TemplateType": 5,
+  "TemplateStyleType": 6,
+  "DataFetchMode": "dynamic",
+  "CardBackgroundUrl": "https://lf-aihub.douyinpic.com/obj/developer/card_7720960024587078435_ext/c084c7cb16c3.png",
+  "BgMusicUrl": "https://lf-aihub.douyinvod.com/obj/developer/card_7720960024587078435_ext/9e1edd7a720a.mp3",
+  "Button": "进店开酿",
+  "RecommendReasonPrefix": "把心情",
+  "RecommendReasonSuffix": "酿成汽水",
+  "PrimaryColor": "#03283a",
+  "ContentInfoList": [
+    {
+      "PageIndex": "pages/index/index",
+      "PageURL": "https://m.zjbyte.net/share/douyin/?token=OEUxMzUzQkQxRDk0NzZqdmlzN3Jp&share_channel=copy"
+    }
+  ],
+  "BgmConfig": {
+    "auto_play": true,
+    "landing_behavior": "pause",
+    "bgm_ducking_volume": 0.2
+  }
+}

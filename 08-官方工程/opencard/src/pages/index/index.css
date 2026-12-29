@@ -1,0 +1,332 @@
+/* 情绪汽水铺 · 兴趣卡卡面（OpenCard / Lynx）
+ * 尺寸约束：小档 343×300、中档 370×442、大档 398×481 弹性兼容。
+ * 壳层 .widget-root / .widget-body / .widget-footer 保留模板基线，仅替换业务内容样式。 */
+
+.widget-root {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 3.2vh 4.3vw;
+  background: var(--widget-bg);
+  border: 1px solid var(--widget-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.widget-header,
+.widget-footer {
+  display: flex;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+}
+
+.widget-body {
+  box-sizing: border-box;
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  flex-direction: column;
+  width: 100%;
+  min-height: 0;
+}
+
+.widget-adaptive {
+  display: flex;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  width: 100%;
+  min-height: 0;
+}
+
+.widget-footer {
+  box-sizing: border-box;
+  flex-direction: column;
+  width: 100%;
+  padding-top: 1.4vh;
+}
+
+/* ---------- 顶部提问 ---------- */
+.soda-top {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  width: 100%;
+}
+
+.soda-kicker {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+}
+
+.soda-kicker-dot {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: 5px;
+  width: 5px;
+  height: 5px;
+  border-radius: 3px;
+  background-color: #ffce7a;
+  box-shadow: 0 0 8px rgba(255, 206, 122, 0.9);
+}
+
+.soda-kicker-text {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  margin-left: 6px;
+  color: rgba(243, 234, 215, 0.5);
+  font-size: 11px;
+  line-height: 16px;
+  letter-spacing: 1.5px;
+}
+
+.soda-question {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  margin-top: 4px;
+  color: #fff4dd;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: 0.5px;
+}
+
+/* ---------- 主舞台：左瓶右选 ---------- */
+.soda-stage {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  width: 100%;
+  min-height: 0;
+  margin-top: 1.2vh;
+}
+
+.soda-bottle-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: 30%;
+  width: 30%;
+  height: 100%;
+  min-height: 0;
+}
+
+.soda-halo {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 150px;
+  height: 150px;
+  margin-left: -75px;
+  margin-top: -75px;
+  border-radius: 75px;
+  opacity: 0.55;
+}
+
+.soda-halo-sun {
+  background-image: radial-gradient(circle at center, rgba(255, 184, 77, 0.8) 0%, rgba(255, 184, 77, 0) 68%);
+}
+
+.soda-halo-soft {
+  background-image: radial-gradient(circle at center, rgba(142, 216, 255, 0.8) 0%, rgba(142, 216, 255, 0) 68%);
+}
+
+.soda-halo-damp {
+  background-image: radial-gradient(circle at center, rgba(199, 163, 255, 0.8) 0%, rgba(199, 163, 255, 0) 68%);
+}
+
+.soda-halo-spark {
+  background-image: radial-gradient(circle at center, rgba(255, 138, 102, 0.8) 0%, rgba(255, 138, 102, 0) 68%);
+}
+
+.soda-bottle {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- 右侧信息与四心情胶囊 ---------- */
+.soda-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 0;
+  min-width: 0;
+  margin-left: 8px;
+}
+
+.soda-special {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  margin-bottom: 3px;
+  color: #ffd88f;
+  font-size: 10px;
+  line-height: 14px;
+  letter-spacing: 1.2px;
+  white-space: nowrap;
+}
+
+.soda-mood-title {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  color: #fff1d2;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 25px;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.soda-mood-line {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  margin-top: 3px;
+  color: rgba(243, 234, 215, 0.72);
+  font-size: 12px;
+  line-height: 17px;
+}
+
+.soda-pills {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  width: 100%;
+  margin-top: 1.2vh;
+}
+
+.soda-pill {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  width: 48.5%;
+  height: 32px;
+  margin-bottom: 6px;
+  padding: 0 4px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 16px;
+  background-color: rgba(255, 255, 255, 0.07);
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.soda-pill-active {
+  border-color: rgba(255, 243, 220, 0.95);
+  background-color: rgba(255, 243, 220, 0.95);
+}
+
+.soda-pill-dot {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: 6px;
+  width: 6px;
+  height: 6px;
+  border-radius: 3px;
+}
+
+.soda-dot-sun {
+  background-color: #ffb84d;
+}
+
+.soda-dot-soft {
+  background-color: #8ed8ff;
+}
+
+.soda-dot-damp {
+  background-color: #c7a3ff;
+}
+
+.soda-dot-spark {
+  background-color: #ff8a66;
+}
+
+.soda-pill-text {
+  flex-grow: 0;
+  flex-shrink: 1;
+  flex-basis: auto;
+  margin-left: 4px;
+  color: rgba(243, 234, 215, 0.78);
+  font-size: 12px;
+  line-height: 16px;
+  white-space: nowrap;
+}
+
+.soda-pill-active .soda-pill-text {
+  color: #102133;
+  font-weight: 600;
+}
+
+/* ---------- 底部唯一落地页入口 ---------- */
+.soda-cta {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  width: 100%;
+  height: 46px;
+  border-radius: 23px;
+  background-image: linear-gradient(100deg, #ffd88f 0%, #ffb054 52%, #ff8b4d 100%);
+  box-shadow: 0 8px 20px rgba(255, 150, 70, 0.28);
+  transition: transform 0.15s ease, opacity 0.2s ease;
+}
+
+.soda-cta-text {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  color: #23140a;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 20px;
+  letter-spacing: 2px;
+}
+
+.soda-cta-arrow {
+  flex-grow: 0;
+  flex-shrink: 0;
+  flex-basis: auto;
+  margin-left: 6px;
+  color: #23140a;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 20px;
+}
