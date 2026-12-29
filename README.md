@@ -1,3 +1,10 @@
+> **状态：暂时归档（Temporary Archive）｜2026-12-29**
+>
+> 本仓库处于 GitHub 只读归档状态。这是**暂时归档**，不是永久归档，也不代表项目终止。
+> 归档期间，代码、提交历史以及已有的 Release / Pages 保持可访问；公开仓可克隆、Star、Fork，私有仓仅限现有协作者。不能提交代码、发起 Issue / PR、评论或发布新版本。
+> 恢复开发时，由仓库所有者解除归档（unarchive），更新本声明，并同步修改治理台账中的 `lifecycle`。
+> 治理口径见 [ReSerendipity/.github 治理规范 §15.7](https://github.com/ReSerendipity/.github/blob/main/governance/REPOSITORY_GUIDELINES.md)。
+
 # 情绪汽水铺 ·「把心情酿成汽水」兴趣卡（V3.1）
 
 > TRAE 社区「用 TRAE 做兴趣卡」活动投稿作品。当前已通过抖音兴趣卡 CLI 部署到 `card_7720960024587078435_ext`，代码版本 V16；2026-12-19 21:20:23 提交发布审核（V1.0.0，公开可见），**2026-12-20 02:31:53 审核通过并上线**（V1.0.0，`shareable: true`）。发布证明截图与线上分享二维码已归档，TRAE 社区投稿帖已于 2026-12-20 09:24 提交（四部分正文 + 15 个附件），当前待版主审批公开。
